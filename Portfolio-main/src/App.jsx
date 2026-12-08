@@ -295,7 +295,7 @@ const App = () => {
                   /> Tech Stack & Tools
                 </h3>
                 <div className="flex flex-wrap gap-3">
-                  {['React.js', 'Tailwind CSS', 'HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'Laravel', 'MySQL', 'PostgreSQL', 'Git/GitHub', 'Docker', 'Figma'].map((tech) => (
+                  {['React.js', 'Tailwind CSS', 'HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'Laravel', 'MySQL', 'PostgreSQL', 'Git/GitHub', 'Docker', 'Figma', 'Java', 'Bootstrap', 'Canva', 'Wordpress', 'Wix', 'Webflow', 'Framer'].map((tech) => (
                     <motion.span
                       key={tech}
                       whileHover={{ scale: 1.1, y: -2 }}
